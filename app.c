@@ -53,10 +53,7 @@ float union_rsqrt(float number)
 
 int main(){
 
-    FloatInUnion fi;
-
-    fi.f = 5.5;
-
+    
 
     printf("This is the output form Union logic: %f\n",union_rsqrt(5.5));
     printf("This is the output for QaukeIII Developer Algo: %f",quake_rsqrt(5.5));
